@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:090b10,50:11161f,100:090b10&height=150&section=header&text=VEER%20TEJANI&fontSize=46&fontColor=f5b942&fontAlignY=44&desc=MERN%20STACK%20%C2%B7%20COMPETITIVE%20PROGRAMMER%20%C2%B7%20CSI%20TECHNICAL%20HEAD&descSize=13&descColor=38bdf8&descAlignY=72" alt="Veer Tejani Header" width="100%" />
+
 <br />
 
 [![Launch VEER.OS](https://img.shields.io/badge/LAUNCH_INTERACTIVE_OS-VEER.OS_V1.0-f5b942?style=for-the-badge&logo=gnometerminal&logoColor=090b10&labelColor=11161f)](https://veerct101.github.io/veer-os/)
@@ -17,7 +19,7 @@ name:        Veer Tejani
 education:   B.Tech CSE @ Nirma University, Ahmedabad (2024 – 2028)
 cgpa:        8.85 / 10
 focus:       MERN Stack Development · Algorithmic Problem Solving
-languages:   C++ · JavaScript
+languages:   C · C++ · JavaScript
 leadership:  Technical Head @ CSI, Nirma University
 interests:   Competitive Programming · Full Stack Development · Cricket · Gaming
 interface:   https://veerct101.github.io/veer-os/
@@ -64,13 +66,15 @@ interface:   https://veerct101.github.io/veer-os/
 
 ## `03 // THE STACK`
 
-| Domain | Technologies |
+| Category | Skills & Technologies |
 | :--- | :--- |
-| **Programming** | ![C++](https://img.shields.io/badge/C++-11161f?style=flat-square&logo=cplusplus&logoColor=38bdf8) ![JavaScript](https://img.shields.io/badge/JavaScript-11161f?style=flat-square&logo=javascript&logoColor=f5b942) |
-| **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-11161f?style=flat-square&logo=html5&logoColor=f5b942) ![CSS3](https://img.shields.io/badge/CSS3-11161f?style=flat-square&logo=css3&logoColor=38bdf8) ![React](https://img.shields.io/badge/React-11161f?style=flat-square&logo=react&logoColor=38bdf8) |
+| **Languages** | ![C](https://img.shields.io/badge/C-11161f?style=flat-square&logo=c&logoColor=38bdf8) ![C++](https://img.shields.io/badge/C++-11161f?style=flat-square&logo=cplusplus&logoColor=38bdf8) ![JavaScript](https://img.shields.io/badge/JavaScript-11161f?style=flat-square&logo=javascript&logoColor=f5b942) |
+| **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-11161f?style=flat-square&logo=html5&logoColor=f5b942) ![CSS3](https://img.shields.io/badge/CSS3-11161f?style=flat-square&logo=css3&logoColor=38bdf8) ![React.js](https://img.shields.io/badge/React.js-11161f?style=flat-square&logo=react&logoColor=38bdf8) |
 | **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-11161f?style=flat-square&logo=nodedotjs&logoColor=10b981) ![Express.js](https://img.shields.io/badge/Express.js-11161f?style=flat-square&logo=express&logoColor=f1f5f9) |
-| **Database** | ![MongoDB](https://img.shields.io/badge/MongoDB-11161f?style=flat-square&logo=mongodb&logoColor=10b981) |
-| **Tools** | ![Git](https://img.shields.io/badge/Git-11161f?style=flat-square&logo=git&logoColor=f5b942) ![GitHub](https://img.shields.io/badge/GitHub-11161f?style=flat-square&logo=github&logoColor=f1f5f9) ![Docker](https://img.shields.io/badge/Docker-11161f?style=flat-square&logo=docker&logoColor=38bdf8) |
+| **Database & Caching** | ![MongoDB](https://img.shields.io/badge/MongoDB-11161f?style=flat-square&logo=mongodb&logoColor=10b981) ![SQL*Plus](https://img.shields.io/badge/SQL*Plus-11161f?style=flat-square&logo=oracle&logoColor=f5b942) ![Redis](https://img.shields.io/badge/Redis-11161f?style=flat-square&logo=redis&logoColor=f87171) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-11161f?style=flat-square&logo=git&logoColor=f5b942) ![GitHub](https://img.shields.io/badge/GitHub-11161f?style=flat-square&logo=github&logoColor=f1f5f9) |
+| **Concepts** | Data Structures and Algorithms · Object Oriented Programming · Operating System · Database Management System |
+| **Soft Skills** | Problem Solving · Teamwork · Leadership · Time Management |
 
 ---
 
