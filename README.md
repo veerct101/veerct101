@@ -1,96 +1,107 @@
 <div align="center">
 
-```text
-root@veer:~$ ./veer-os --profile
-> VEER.OS — Developer Environment v1.0
-> User: Veer Tejani | B.Tech CSE @ Nirma University (2024–2028)
-```
+<br />
 
-# Hi, I'm Veer Tejani (`veerct101`)
-
-**MERN Stack Developer · Competitive Programmer · Technical Head @ CSI, Nirma University**
-
-[![Launch VEER.OS](https://img.shields.io/badge/LAUNCH-VEER.OS_INTERACTIVE_PORTFOLIO-39ff14?style=for-the-badge&logo=gnometerminal&logoColor=06080a&labelColor=0a0f14)](https://veerct101.github.io/veer-os/)
-[![GitHub](https://img.shields.io/badge/GitHub-veerct101-0a0f14?style=for-the-badge&logo=github&logoColor=39ff14)](https://github.com/veerct101)
-[![LeetCode](https://img.shields.io/badge/LeetCode-1843-0a0f14?style=for-the-badge&logo=leetcode&logoColor=ffa116)](https://leetcode.com/u/veertejani101/)
-[![Codeforces](https://img.shields.io/badge/Codeforces-Pupil_(1294)-0a0f14?style=for-the-badge&logo=codeforces&logoColor=00e5ff)](https://codeforces.com/profile/veertejani101)
-[![CodeChef](https://img.shields.io/badge/CodeChef-3_Star-0a0f14?style=for-the-badge&logo=codechef&logoColor=39ff14)](https://www.codechef.com/users/veerct_123)
+[![Launch VEER.OS](https://img.shields.io/badge/LAUNCH_INTERACTIVE_OS-VEER.OS_V1.0-f5b942?style=for-the-badge&logo=gnometerminal&logoColor=090b10&labelColor=11161f)](https://veerct101.github.io/veer-os/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-veer--tejani-38bdf8?style=for-the-badge&logo=linkedin&logoColor=090b10&labelColor=11161f)](https://www.linkedin.com/in/veer-tejani/)
+[![Email](https://img.shields.io/badge/Email-veertejani101%40gmail.com-10b981?style=for-the-badge&logo=gmail&logoColor=090b10&labelColor=11161f)](mailto:veertejani101@gmail.com)
 
 </div>
 
-> **Note:** GitHub Profile READMEs only render static Markdown. Deploy this **VEER.OS** app (e.g., via GitHub Pages or Vercel) and update the **Launch VEER.OS** link above with your live URL so visitors can jump straight into the interactive terminal, Skill Universe, and live analytics!
+---
+
+## `01 // WHOAMI`
+
+```yaml
+name:        Veer Tejani
+education:   B.Tech CSE @ Nirma University, Ahmedabad (2024 – 2028)
+cgpa:        8.85 / 10
+focus:       MERN Stack Development · Algorithmic Problem Solving
+languages:   C++ · JavaScript
+leadership:  Technical Head @ CSI, Nirma University
+interests:   Competitive Programming · Full Stack Development · Cricket · Gaming
+interface:   https://veerct101.github.io/veer-os/
+```
 
 ---
 
-## `whoami` — About Me
-
-- **Education:** B.Tech in Computer Science and Engineering — **Nirma University, Ahmedabad** (`2024 – 2028`) · **CGPA: 8.85 / 10**
-- **Development:** MERN Stack Developer building full-stack applications with **React**, **Node.js**, **Express.js**, and **MongoDB**
-- **Programming:** **C++** and **JavaScript**
-- **Competitive Programming:** Active on **LeetCode**, **Codeforces**, and **CodeChef**
-- **Leadership:** **Technical Head** at **CSI, Nirma University**
-- **Interests:** Competitive Programming, Full Stack Development, Cricket, and Gaming
-
----
-
-## `skills` — Tech Stack
-
-| Category | Technologies |
-| --- | --- |
-| **Programming** | ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
-| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) |
-| **Database** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) |
-| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
-
----
-
-## `achievements` & `cp-stats`
-
-- **LeetCode:** Contest Rating **1843** ([`veertejani101`](https://leetcode.com/u/veertejani101/))
-- **Codeforces:** Max Rating **1294** — **Pupil** ([`veertejani101`](https://codeforces.com/profile/veertejani101))
-- **CodeChef:** **3 Star** ([`veerct_123`](https://www.codechef.com/users/veerct_123))
-- **INHACKaMIND Hackathon:** **Top 5** among **300+ teams**
-- **CSI, Nirma University:** **Technical Head**
-
----
-
-## `github` — GitHub Activity
+## `02 // LIVE COMPETITIVE PROGRAMMING TELEMETRY`
 
 <div align="center">
 
-![Veer's GitHub Stats](https://github-readme-stats.vercel.app/api?username=veerct101&show_icons=true&bg_color=0a0f14&title_color=39ff14&icon_color=00e5ff&text_color=ecf5f0&border_color=1e2d38)
-![Veer's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=veerct101&layout=compact&bg_color=0a0f14&title_color=39ff14&text_color=ecf5f0&border_color=1e2d38)
+[![Codeforces Live Rating](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Dveertejani101&query=%24.result%5B0%5D.rating&label=Codeforces%20Live&color=38bdf8&labelColor=11161f&style=for-the-badge&logo=codeforces&logoColor=38bdf8)](https://codeforces.com/profile/veertejani101)
+[![Codeforces Max Rating](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3Dveertejani101&query=%24.result%5B0%5D.maxRating&label=CF%20Max&color=818cf8&labelColor=11161f&style=for-the-badge)](https://codeforces.com/profile/veertejani101)
+[![LeetCode Live Solved](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fleetcode-api-faisalshohag.vercel.app%2Fveertejani101&query=%24.totalSolved&label=LeetCode%20Solved&color=f5b942&labelColor=11161f&style=for-the-badge&logo=leetcode&logoColor=f5b942)](https://leetcode.com/u/veertejani101/)
+[![LeetCode Live Rank](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fleetcode-api-faisalshohag.vercel.app%2Fveertejani101&query=%24.ranking&label=LC%20Global%20Rank&color=10b981&labelColor=11161f&style=for-the-badge)](https://leetcode.com/u/veertejani101/)
+[![CodeChef Tier](https://img.shields.io/badge/CodeChef-3_Star-f5b942?style=for-the-badge&labelColor=11161f&logo=codechef&logoColor=f5b942)](https://www.codechef.com/users/veerct_123)
+
+<br />
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://leetcode.com/u/veertejani101/">
+        <img src="https://leetcard.jacoblin.cool/veertejani101?theme=dark&font=JetBrains%20Mono&ext=contest" alt="Veer Tejani LeetCode Live Stats" width="100%" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://codeforces.com/profile/veertejani101">
+        <img src="https://codeforces-readme-stats.vercel.app/api/card?username=veertejani101&theme=tokyonight&border_color=1e293b" alt="Veer Tejani Codeforces Live Stats" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+| Platform | Handle | Verified Benchmark | Live Profile |
+| :--- | :--- | :--- | :--- |
+| **LeetCode** | `veertejani101` | Contest Rating **1843** · Live Solved Counter Above | [View Profile →](https://leetcode.com/u/veertejani101/) |
+| **Codeforces** | `veertejani101` | **Pupil** · Live Rating & Max Rating Above | [View Profile →](https://codeforces.com/profile/veertejani101) |
+| **CodeChef** | `veerct_123` | **3 Star** Competitive Programmer | [View Profile →](https://www.codechef.com/users/veerct_123) |
+
+---
+
+## `03 // THE STACK`
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Programming** | ![C++](https://img.shields.io/badge/C++-11161f?style=flat-square&logo=cplusplus&logoColor=38bdf8) ![JavaScript](https://img.shields.io/badge/JavaScript-11161f?style=flat-square&logo=javascript&logoColor=f5b942) |
+| **Frontend** | ![HTML5](https://img.shields.io/badge/HTML5-11161f?style=flat-square&logo=html5&logoColor=f5b942) ![CSS3](https://img.shields.io/badge/CSS3-11161f?style=flat-square&logo=css3&logoColor=38bdf8) ![React](https://img.shields.io/badge/React-11161f?style=flat-square&logo=react&logoColor=38bdf8) |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-11161f?style=flat-square&logo=nodedotjs&logoColor=10b981) ![Express.js](https://img.shields.io/badge/Express.js-11161f?style=flat-square&logo=express&logoColor=f1f5f9) |
+| **Database** | ![MongoDB](https://img.shields.io/badge/MongoDB-11161f?style=flat-square&logo=mongodb&logoColor=10b981) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-11161f?style=flat-square&logo=git&logoColor=f5b942) ![GitHub](https://img.shields.io/badge/GitHub-11161f?style=flat-square&logo=github&logoColor=f1f5f9) ![Docker](https://img.shields.io/badge/Docker-11161f?style=flat-square&logo=docker&logoColor=38bdf8) |
+
+---
+
+## `04 // PROOF OF WORK`
+
+| Milestone | Detail |
+| :--- | :--- |
+| **INHACKaMIND** | **Top 5** among **300+ teams** |
+| **CSI, Nirma University** | **Technical Head** |
+| **LeetCode** | Contest Rating **1843** |
+| **Codeforces** | Max Rating **1294** (**Pupil**) |
+| **CodeChef** | **3 Star** |
+
+---
+
+## `05 // LIVE GITHUB ACTIVITY`
+
+<div align="center">
+
+<a href="https://veerct101.github.io/veer-os/">
+  <img src="https://streak-stats.demolab.com?user=veerct101&background=090b10&border=1e293b&stroke=1e293b&ring=f5b942&fire=f5b942&currStreakNum=f1f5f9&sideNums=38bdf8&currStreakLabel=f5b942&sideLabels=94a3b8&dates=64748b" alt="Veer Tejani GitHub Streak" />
+</a>
 
 </div>
 
 ---
 
-## `contact` — Connect
+<div align="center">
 
-- **GitHub:** https://github.com/veerct101
-- **LinkedIn:** https://www.linkedin.com/in/veer-tejani/
-- **Email:** veertejani101@gmail.com
-- **LeetCode:** https://leetcode.com/u/veertejani101/
-- **Codeforces:** https://codeforces.com/profile/veertejani101
-- **CodeChef:** https://www.codechef.com/users/veerct_123
+**[Explore Interactive Terminal, Skill Universe & Live Charts in VEER.OS →](https://veerct101.github.io/veer-os/)**
 
----
+<sub>`© 2026 VEER TEJANI · CRAFTED WITH /// CURIOSITY`</sub>
 
-<details>
-<summary><strong>Running VEER.OS Locally / Deploying</strong></summary>
-
-```bash
-npm install
-npm run dev
-```
-
-To build for production or deploy via GitHub Pages:
-
-```bash
-npm run build
-```
-
-Includes a ready-to-use GitHub Actions workflow in `.github/workflows/deploy.yml` for GitHub Pages.
-
-</details>
+</div>
